@@ -14,7 +14,7 @@ A full-stack blogging application built with React and Node.js.
 cd backend
 npm install
 npm start
-```
+``
 
 ### Frontend
 ```bash
